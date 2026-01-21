@@ -1,0 +1,48 @@
+{
+  "name": "opencode-google-quota",
+  "version": "1.0.0",
+  "description": "OpenCode plugin to check Google/Antigravity subscription quota for Gemini and Claude models",
+  "main": "src/index.ts",
+  "bin": {
+    "gquota": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist",
+    "cli": "node bin/cli.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "google",
+    "gemini",
+    "antigravity",
+    "quota",
+    "plugin",
+    "claude"
+  ],
+  "author": "nguyenngothuong",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyenngothuong/opencode-google-quota.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nguyenngothuong/opencode-google-quota/issues"
+  },
+  "homepage": "https://github.com/nguyenngothuong/opencode-google-quota#readme",
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ]
+}
